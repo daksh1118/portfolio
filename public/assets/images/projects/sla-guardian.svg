@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none" role="img" aria-label="SLA Guardian 5G network slice allocation telemetry preview">
+  <rect width="640" height="380" rx="14" fill="#0B0D0C"/>
+  <rect x="1" y="1" width="638" height="378" rx="13" stroke="#29312B"/>
+
+  <rect x="28" y="26" width="184" height="66" rx="10" fill="#151A16" stroke="#A3E635" stroke-opacity="0.5"/>
+  <text x="46" y="50" font-family="monospace" font-size="12" font-weight="700" fill="#A3E635">eMBB SLICE</text>
+  <text x="46" y="74" font-family="system-ui, sans-serif" font-size="12" fill="#F5F7F4">High Throughput Traffic</text>
+
+  <rect x="228" y="26" width="184" height="66" rx="10" fill="#151A16" stroke="#29312B"/>
+  <text x="246" y="50" font-family="monospace" font-size="12" font-weight="700" fill="#F5F7F4">URLLC SLICE</text>
+  <text x="246" y="74" font-family="system-ui, sans-serif" font-size="12" fill="#929B93">Ultra-Low Latency SLA</text>
+
+  <rect x="428" y="26" width="184" height="66" rx="10" fill="#151A16" stroke="#29312B"/>
+  <text x="446" y="50" font-family="monospace" font-size="12" font-weight="700" fill="#A3E635">mURLLC SLICE</text>
+  <text x="446" y="74" font-family="system-ui, sans-serif" font-size="12" fill="#929B93">Mission-Critical Nodes</text>
+
+  <rect x="28" y="110" width="584" height="242" rx="12" fill="#101411" stroke="#29312B"/>
+  <text x="48" y="140" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F5F7F4">RL Resource Allocation vs. SLA Threshold</text>
+  <text x="592" y="140" text-anchor="end" font-family="monospace" font-size="11.5" fill="#A3E635">SIMULATION TELEMETRY</text>
+
+  <line x1="48" y1="176" x2="592" y2="176" stroke="#29312B" stroke-dasharray="4 4"/>
+  <line x1="48" y1="224" x2="592" y2="224" stroke="#29312B" stroke-dasharray="4 4"/>
+  <line x1="48" y1="272" x2="592" y2="272" stroke="#29312B" stroke-dasharray="4 4"/>
+  <line x1="48" y1="316" x2="592" y2="316" stroke="#29312B"/>
+
+  <line x1="48" y1="196" x2="592" y2="196" stroke="#F59E0B" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="588" y="190" text-anchor="end" font-family="monospace" font-size="10.5" fill="#FBBF24">SLA BOUNDARY</text>
+
+  <path d="M52 292 C110 278, 150 232, 210 242 C265 250, 315 212, 375 218 C430 224, 495 206, 586 212" stroke="#A3E635" stroke-width="3" stroke-linecap="round"/>
+  <path d="M52 308 C120 296, 175 276, 235 268 C295 260, 355 248, 420 242 C480 238, 535 228, 586 230" stroke="#929B93" stroke-width="2.2" stroke-linecap="round"/>
+
+  <text x="48" y="338" font-family="monospace" font-size="11" fill="#929B93">Policy: Reinforcement Learning Agent</text>
+  <text x="592" y="338" text-anchor="end" font-family="monospace" font-size="11" fill="#A3E635">SLA Monitoring</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none" role="img" aria-label="InsightsHub campus feedback and analytics dashboard preview">
+  <rect width="640" height="380" rx="14" fill="#0B0D0C"/>
+  <rect x="1" y="1" width="638" height="378" rx="13" stroke="#29312B"/>
+
+  <rect x="24" y="24" width="152" height="332" rx="12" fill="#101411" stroke="#29312B"/>
+  <text x="42" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F5F7F4">InsightsHub</text>
+  <rect x="38" y="76" width="124" height="32" rx="7" fill="#A3E635" fill-opacity="0.14" stroke="#A3E635" stroke-opacity="0.5"/>
+  <text x="52" y="96" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#A3E635">Analytics</text>
+  <rect x="38" y="118" width="124" height="32" rx="7" fill="#151A16"/>
+  <text x="52" y="138" font-family="system-ui, sans-serif" font-size="12" fill="#929B93">Submissions</text>
+  <rect x="38" y="160" width="124" height="32" rx="7" fill="#151A16"/>
+  <text x="52" y="180" font-family="system-ui, sans-serif" font-size="12" fill="#929B93">Departments</text>
+  <rect x="38" y="294" width="124" height="42" rx="8" fill="#151A16" stroke="#29312B"/>
+  <text x="48" y="319" font-family="monospace" font-size="10.5" fill="#A3E635">Student / Admin</text>
+
+  <rect x="192" y="24" width="136" height="76" rx="10" fill="#151A16" stroke="#29312B"/>
+  <text x="208" y="48" font-family="monospace" font-size="10.5" fill="#929B93">FEEDBACK FORM</text>
+  <text x="208" y="78" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F5F7F4">Firestore Sync</text>
+
+  <rect x="340" y="24" width="136" height="76" rx="10" fill="#151A16" stroke="#29312B"/>
+  <text x="356" y="48" font-family="monospace" font-size="10.5" fill="#929B93">ACCESS CONTROL</text>
+  <text x="356" y="78" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#A3E635">Role Gated</text>
+
+  <rect x="488" y="24" width="128" height="76" rx="10" fill="#151A16" stroke="#29312B"/>
+  <text x="504" y="48" font-family="monospace" font-size="10.5" fill="#929B93">INSIGHTS</text>
+  <text x="504" y="78" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#F5F7F4">Visualized</text>
+
+  <rect x="192" y="116" width="424" height="240" rx="12" fill="#101411" stroke="#29312B"/>
+  <text x="212" y="146" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#F5F7F4">Feedback Category Breakdown</text>
+  <rect x="224" y="236" width="44" height="86" rx="6" fill="#A3E635" fill-opacity="0.7"/>
+  <rect x="292" y="196" width="44" height="126" rx="6" fill="#A3E635"/>
+  <rect x="360" y="218" width="44" height="104" rx="6" fill="#929B93" fill-opacity="0.55"/>
+  <rect x="428" y="178" width="44" height="144" rx="6" fill="#A3E635" fill-opacity="0.85"/>
+  <rect x="496" y="248" width="44" height="74" rx="6" fill="#929B93" fill-opacity="0.4"/>
+  <line x1="210" y1="322" x2="594" y2="322" stroke="#29312B"/>
+  <text x="246" y="340" text-anchor="middle" font-family="monospace" font-size="10" fill="#929B93">Labs</text>
+  <text x="314" y="340" text-anchor="middle" font-family="monospace" font-size="10" fill="#929B93">Courses</text>
+  <text x="382" y="340" text-anchor="middle" font-family="monospace" font-size="10" fill="#929B93">Campus</text>
+  <text x="450" y="340" text-anchor="middle" font-family="monospace" font-size="10" fill="#929B93">Faculty</text>
+  <text x="518" y="340" text-anchor="middle" font-family="monospace" font-size="10" fill="#929B93">Events</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none" role="img" aria-label="DDC Inventory and Sales Management multi-tenant preview">
+  <rect width="640" height="380" rx="14" fill="#0B0D0C"/>
+  <rect x="1" y="1" width="638" height="378" rx="13" stroke="#29312B"/>
+
+  <rect x="24" y="24" width="592" height="44" rx="10" fill="#151A16" stroke="#29312B"/>
+  <text x="44" y="51" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#F5F7F4">DDC B2B Operations</text>
+  <rect x="248" y="34" width="118" height="24" rx="6" fill="#101411" stroke="#A3E635" stroke-opacity="0.5"/>
+  <text x="307" y="50" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#A3E635">Multi-Tenant</text>
+  <rect x="376" y="34" width="106" height="24" rx="6" fill="#101411" stroke="#29312B"/>
+  <text x="429" y="50" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#F5F7F4">Branch RBAC</text>
+  <rect x="492" y="34" width="108" height="24" rx="6" fill="#101411" stroke="#29312B"/>
+  <text x="546" y="50" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#929B93">TypeScript</text>
+
+  <rect x="24" y="86" width="186" height="106" rx="10" fill="#101411" stroke="#29312B"/>
+  <text x="42" y="114" font-family="monospace" font-size="11" fill="#A3E635">01 / INVENTORY</text>
+  <text x="42" y="140" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#F5F7F4">Branch Stock Ledger</text>
+  <rect x="42" y="158" width="136" height="8" rx="4" fill="#929B93" fill-opacity="0.4"/>
+
+  <rect x="227" y="86" width="186" height="106" rx="10" fill="#101411" stroke="#29312B"/>
+  <text x="245" y="114" font-family="monospace" font-size="11" fill="#A3E635">02 / ORDERS</text>
+  <text x="245" y="140" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#F5F7F4">B2B Sales Pipeline</text>
+  <rect x="245" y="158" width="142" height="8" rx="4" fill="#929B93" fill-opacity="0.4"/>
+
+  <rect x="430" y="86" width="186" height="106" rx="10" fill="#101411" stroke="#29312B"/>
+  <text x="448" y="114" font-family="monospace" font-size="11" fill="#A3E635">03 / SETTLEMENT</text>
+  <text x="448" y="140" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#F5F7F4">Delivery &amp; Payments</text>
+  <rect x="448" y="158" width="128" height="8" rx="4" fill="#929B93" fill-opacity="0.4"/>
+
+  <rect x="24" y="210" width="592" height="146" rx="12" fill="#151A16" stroke="#29312B"/>
+  <text x="44" y="240" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#F5F7F4">Recent Distribution Activity</text>
+  <rect x="44" y="258" width="552" height="28" rx="6" fill="#101411"/>
+  <rect x="58" y="268" width="90" height="7" rx="3.5" fill="#F5F7F4" fill-opacity="0.7"/>
+  <rect x="200" y="268" width="120" height="7" rx="3.5" fill="#929B93" fill-opacity="0.5"/>
+  <rect x="490" y="264" width="90" height="16" rx="8" fill="#A3E635" fill-opacity="0.18"/>
+  <text x="535" y="275" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#A3E635">DISPATCHED</text>
+
+  <rect x="44" y="296" width="552" height="28" rx="6" fill="#101411"/>
+  <rect x="58" y="306" width="106" height="7" rx="3.5" fill="#F5F7F4" fill-opacity="0.7"/>
+  <rect x="200" y="306" width="110" height="7" rx="3.5" fill="#929B93" fill-opacity="0.5"/>
+  <rect x="490" y="302" width="90" height="16" rx="8" fill="#1C231D" stroke="#29312B"/>
+  <text x="535" y="313" text-anchor="middle" font-family="monospace" font-size="9.5" fill="#F5F7F4">IN_TRANSIT</text>
+</svg>

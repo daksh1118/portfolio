@@ -1,0 +1,2 @@
+# Place your actual resume PDF here as: assets/resume.pdf
+# Then set resume.available = true (or deploy over HTTP where HEAD check detects it automatically) in js/config.js

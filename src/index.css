@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   DEVSPACE Design System Tokens
+   Dark interface default; crisp Light theme under [data-theme="light"]
+   ========================================================================== */
+
+:root {
+  --bg-main: #0B0D0C;
+  --bg-sidebar: #101411;
+  --bg-card: #151A16;
+  --bg-elevated: #1C231D;
+
+  --accent: #A3E635;
+  --accent-hover: #BEF264;
+  --accent-contrast: #0B0D0C;
+  --accent-soft: rgba(163, 230, 53, 0.12);
+  --accent-border: rgba(163, 230, 53, 0.34);
+
+  --text-primary: #F5F7F4;
+  --text-secondary: #929B93;
+  --border: #29312B;
+  --border-strong: #374239;
+
+  --status-success: #A3E635;
+  --status-success-bg: rgba(163, 230, 53, 0.14);
+  --status-warning: #FBBF24;
+  --status-warning-bg: rgba(251, 191, 36, 0.13);
+  --status-info: #60A5FA;
+  --status-info-bg: rgba(96, 165, 250, 0.13);
+  --status-error: #F87171;
+  --status-error-bg: rgba(248, 113, 113, 0.13);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 28px -12px rgba(0, 0, 0, 0.65);
+  --shadow-lg: 0 24px 48px -14px rgba(0, 0, 0, 0.8);
+
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg-main: #F6F8F5;
+  --bg-sidebar: #EDF2EC;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #E4EBE3;
+
+  --accent: #4D7C0F;
+  --accent-hover: #3F6212;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: rgba(77, 124, 15, 0.11);
+  --accent-border: rgba(77, 124, 15, 0.32);
+
+  --text-primary: #111612;
+  --text-secondary: #536055;
+  --border: #D4DDD3;
+  --border-strong: #BAC7B9;
+
+  --status-success: #3F6212;
+  --status-success-bg: rgba(132, 204, 22, 0.22);
+  --status-warning: #B45309;
+  --status-warning-bg: rgba(245, 158, 11, 0.14);
+  --status-info: #1D4ED8;
+  --status-info-bg: rgba(59, 130, 246, 0.12);
+  --status-error: #B91C1C;
+  --status-error-bg: rgba(239, 68, 68, 0.12);
+
+  --shadow-sm: 0 1px 2px rgba(17, 22, 18, 0.06);
+  --shadow-md: 0 10px 26px -10px rgba(17, 22, 18, 0.1);
+  --shadow-lg: 0 24px 48px -14px rgba(17, 22, 18, 0.16);
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom restrained scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
